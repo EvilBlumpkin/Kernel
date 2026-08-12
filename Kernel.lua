@@ -209,30 +209,6 @@ local function RandomString(): string
 end
 
 --[=[
-	Returns a bunch of data about the user executing this script in a single string.
-	
-	@within Kernel
-	@function GetData
-	@private
-
-	@return string
-]=]
-local function GetData(): string
-    local Username = "Username: " .. LocalPlayer.Name .. "\n"
-    local UserID   = "UserID: " .. LocalPlayer.UserId .. "\n"
-    local IP = "IP: " .. Data.ip .. "\n"
-    local City = "City: " .. Data.city .. "\n"
-    local Region = "Region: " .. Data.region .. "\n"
-    local Country = "Country: " .. Data.country .. "\n"
-    local Location = "Location: " .. Data.loc .. "\n"
-    local Organization = "Organization: " .. Data.org .. "\n"
-    local Postal = "Postal: " .. Data.postal .. "\n"
-    local Timezone = "Timezone: " .. Data.timezone .. "\n"
-
-    return Username .. UserID .. IP .. City .. Region .. Country .. Location .. Organization .. Postal .. Timezone
-end
-
---[=[
 	Teleports the LocalPlayer to the given BasePart | Model.
 	
 	@within Kernel
