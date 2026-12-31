@@ -1575,7 +1575,7 @@ local function BootRayfield(): ()
 	--// Window declaration
 	Window = Rayfield:CreateWindow({
     	Name = "Kernel",
-    	Subtitle = "By @Asiimov",
+    	Subtitle = "By @thiliestu",
 		Theme = "default",
 		Configuration = {
         	AutoSave = true,
